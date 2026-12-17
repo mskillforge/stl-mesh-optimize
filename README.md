@@ -15,7 +15,11 @@ Naive `bpy.ops.object.modifier_apply` decimation silently breaks industrial part
 
 ## Install
 
-Copy the `stl-mesh-optimize/` folder into your agent's skills directory:
+```bash
+npx skills add mskillforge/stl-mesh-optimize
+```
+
+Or copy the `stl-mesh-optimize/` folder into your agent's skills directory:
 
 - Claude Code / OpenCode: `~/.claude/skills/` (project: `.claude/skills/`)
 - Codex CLI and other agents: your agent's skills folder
@@ -31,6 +35,12 @@ Just ask your agent:
 > "This mesh is 400MB, make it usable"
 
 The skill runs `scripts/reduce_stl.py` and `scripts/verify_stl.py` headlessly via `blender --background --python`.
+
+## Buy & Support
+
+Free and open source. If this skill saves you an afternoon of Blender debugging, grab the paid edition on Ko-fi — same skill, and it funds ongoing development:
+
+**[Get STL Mesh Optimizer — $12](https://ko-fi.com/s/a893158927)** · or all 3 engineering skills in the **[Bundle — $29](https://ko-fi.com/s/b59be60d0c)** (save $4 vs buying separately).
 
 ## License
 
